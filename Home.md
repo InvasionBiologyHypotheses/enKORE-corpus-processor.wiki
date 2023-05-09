@@ -14,5 +14,10 @@ graph TD;
     InvasionBiologyHypotheses-->henKORE-citation-js-plugin;
     InvasionBiologyHypotheses-->enKORE-toolkit;
     InvasionBiologyHypotheses-->enKORE-datafiles;
+    InvasionBiologyHypotheses-->simple_oai_pmh_endpoint;
+    InvasionBiologyHypotheses-->enkore-website;
+    InvasionBiologyHypotheses-->enKORE-dataWrangler;
+    InvasionBiologyHypotheses-->citation-js;
+    InvasionBiologyHypotheses-->citation-js-plugin;
 ```
 
