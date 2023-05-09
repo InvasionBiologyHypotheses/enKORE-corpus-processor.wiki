@@ -10,9 +10,9 @@ Our goal is to foster open knowledge by making the scientific literature machine
 
 ```mermaid
 graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+    InvasionBiologyHypotheses-->enKORE-corpus-processor;
+    InvasionBiologyHypotheses-->henKORE-citation-js-plugin;
+    InvasionBiologyHypotheses-->enKORE-toolkit;
+    InvasionBiologyHypotheses-->enKORE-datafiles;
 ```
 
