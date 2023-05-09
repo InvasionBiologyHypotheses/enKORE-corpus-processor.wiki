@@ -17,5 +17,7 @@ graph TD;
     InvasionBiologyHypotheses-->simple_oai_pmh_endpoint;
     InvasionBiologyHypotheses-->enkore-website;
     InvasionBiologyHypotheses-->enKORE-dataWrangler;
+    InvasionBiologyHypotheses-->citation-js;
+    InvasionBiologyHypotheses-->citation-js-plugin;
 ```
 
