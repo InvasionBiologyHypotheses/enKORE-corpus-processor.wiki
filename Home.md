@@ -6,5 +6,5 @@ Our goal is to foster open knowledge by making the scientific literature machine
 
 ***
 
-<b>Note:</b> The enKore is a component under the umbrella of [Invasion Biology Hypotheses](https://github.com/InvasionBiologyHypotheses), from which knowledge and methods here advanced are freely-opened and expected to be extrapolated to other areas in science.
+*<b>Note:</b> The enKore is a component under the umbrella of [Invasion Biology Hypotheses](https://github.com/InvasionBiologyHypotheses), from which knowledge and methods here advanced are freely-opened and expected to be extrapolated to other areas in science.
 
