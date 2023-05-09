@@ -11,13 +11,11 @@ Our goal is to foster open knowledge by making the scientific literature machine
 ```mermaid
 graph TD;
     InvasionBiologyHypotheses-->enKORE-corpus-processor;
-    InvasionBiologyHypotheses-->henKORE-citation-js-plugin;
+    InvasionBiologyHypotheses-->enKORE-citation-js-plugin;
     InvasionBiologyHypotheses-->enKORE-toolkit;
     InvasionBiologyHypotheses-->enKORE-datafiles;
     InvasionBiologyHypotheses-->simple_oai_pmh_endpoint;
     InvasionBiologyHypotheses-->enkore-website;
     InvasionBiologyHypotheses-->enKORE-dataWrangler;
-    InvasionBiologyHypotheses-->citation-js;
-    InvasionBiologyHypotheses-->citation-js-plugin;
 ```
 
