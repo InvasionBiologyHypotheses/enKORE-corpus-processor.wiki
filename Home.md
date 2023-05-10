@@ -8,6 +8,8 @@ Our goal is to foster open knowledge by making the scientific literature machine
 
 <b>Note:</b> The enKore is a component under the umbrella of [Invasion Biology Hypotheses IBH](https://github.com/InvasionBiologyHypotheses), from which knowledge and methods here advanced are freely-opened and expected to be extrapolated to other areas in science. And the main code-corpora for IBH is as follows:
 
+### Code-corpora
+
 ```mermaid
 graph TD;
     InvasionBiologyHypotheses-->enKORE-corpus-processor;
