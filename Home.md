@@ -10,7 +10,7 @@ Our goal is to foster open knowledge by making the scientific literature machine
 
 ```mermaid
 graph TD;
-    InvasionBiologyHypotheses-->[enKORE-corpus-processor](https://github.com/InvasionBiologyHypotheses/enKORE-corpus-processor);
+    InvasionBiologyHypotheses-->enKORE-corpus-processor;
     InvasionBiologyHypotheses-->enKORE-citation-js-plugin;
     InvasionBiologyHypotheses-->enKORE-toolkit;
     InvasionBiologyHypotheses-->enKORE-datafiles;
